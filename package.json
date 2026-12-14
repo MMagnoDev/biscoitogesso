@@ -1,7 +1,7 @@
 {
-  "name": "analuiza",
+  "name": "biscoitogesso",
   "version": "1.0.0",
-  "description": "",
+  "description": "Site institucional Biscoito Gesso — Construção a Seco e Steel Frame",
   "main": "script.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MMagnoDev/melina.git"
+    "url": "git+https://github.com/MMagnoDev/biscoitogesso.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/MMagnoDev/melina/issues"
+    "url": "https://github.com/MMagnoDev/biscoitogesso/issues"
   },
-  "homepage": "https://github.com/MMagnoDev/melina#readme",
+  "homepage": "https://github.com/MMagnoDev/biscoitogesso#readme",
   "dependencies": {
     "sharp": "^0.35.5"
   }
